@@ -23,3 +23,11 @@ where
   * and should contain a dataset (sub-directory) `fwd`
 
 ### TCell ROI2
+The EM data for the ROI2 dataset can be transformed using the [`transformEmTcellroi2`](https://github.com/janelia-cosem/cosem-lm-em-registration/blob/master/scripts/tcell_roi2/transformEmTcellroi2) script.  Example usage:
+```
+./transformEmTcellroi2 "tcellRoi2_data.n5" "/volumes/raw" "/volumes/raw_transformed"
+```
+where
+* `tcellRoi2_data.n5` is a directory holding the image data to be transformed
+* `/volumes/raw` is the sub-directory of the image data to be transformed
+* `/volumes/raw_transformed` is the sub-directory that will hold the result
